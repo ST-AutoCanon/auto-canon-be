@@ -514,11 +514,11 @@ const SteeringSuspensionSchema = mongoose.Schema({
         value: { type: String, default: "" },
         label: { type: String, default: " Front Type / Description" },       
       },
-      Type_of_springs_provided_at_front_and_Rear: {
+      Type_of_springs_provided_at_Front: {
         value: { type: String, default: "" },
         label: {
           type: String,
-          default: "Type of springs provided at front",
+          default: "Type of springs provided at Front",
         },
         
       },
@@ -527,11 +527,11 @@ const SteeringSuspensionSchema = mongoose.Schema({
         label: { type: String, default: "Anti-roll bar if provided" },
        
       },
-      Type_of_Shock_absorbers_provided_at_the_front_and_Rear: {
+      Type_of_Shock_absorbers_provided_at_the_Front: {
         value: { type: String, default: "" },
         label: {
           type: String,
-          default: "Type of Shock absorbers provided at the front",
+          default: "Type of Shock absorbers provided at the Front",
         },
        
       },
@@ -608,11 +608,11 @@ const SuspensionSchema = mongoose.Schema({
         value: { type: String, default: "" },
         label: { type: String, default: " Front Type / Description" },       
       },
-      Type_of_springs_provided_at_front_and_Rear: {
+      Type_of_springs_provided_at_Front: {
         value: { type: String, default: "" },
         label: {
           type: String,
-          default: "Type of springs provided at front and Rear",
+          default: "Type of springs provided at Front",
         },
         
       },
@@ -621,11 +621,11 @@ const SuspensionSchema = mongoose.Schema({
         label: { type: String, default: "Anti-roll bar if provided" },
        
       },
-      Type_of_Shock_absorbers_provided_at_the_front_and_Rear: {
+      Type_of_Shock_absorbers_provided_at_the_Rear: {
         value: { type: String, default: "" },
         label: {
           type: String,
-          default: "Type of Shock absorbers provided at the front and Rear",
+          default: "Type of Shock absorbers provided at the Rear",
         },
        
       },
