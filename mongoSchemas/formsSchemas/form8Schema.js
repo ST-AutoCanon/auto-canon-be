@@ -270,14 +270,14 @@ const HeadLampSchema = mongoose.Schema({
         label: { type: String, default: "Category of bulb as per AIS-034" },
         display: { type: Boolean, default: false },
       },
-      TAC_Number: {
-        value: { type: String, default: "" },
-        label: {
-          type: String,
-          default: "TAC Number of Main beam headlamp bulb",
-          display: { type: Boolean, default: false },
-        },
-      },
+      // TAC_Number: {
+      //   value: { type: String, default: "" },
+      //   label: {
+      //     type: String,
+      //     default: "TAC Number of Main beam headlamp bulb",
+      //     display: { type: Boolean, default: false },
+      //   },
+      // },
       TAC_Validity: {
         value: { type: String, default: "" },
         label: { type: String, default: "TAC Validity" },
