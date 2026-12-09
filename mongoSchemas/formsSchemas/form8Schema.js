@@ -270,14 +270,14 @@ const HeadLampSchema = mongoose.Schema({
         label: { type: String, default: "Category of bulb as per AIS-034" },
         display: { type: Boolean, default: false },
       },
-      // TAC_Number: {
-      //   value: { type: String, default: "" },
-      //   label: {
-      //     type: String,
-      //     default: "TAC Number of Main beam headlamp bulb",
-      //     display: { type: Boolean, default: false },
-      //   },
-      // },
+      TAC_Number: {
+        value: { type: String, default: "" },
+        label: {
+          type: String,
+          default: "TAC Number of Main beam headlamp bulb",
+        },
+          display: { type: Boolean, default: false },
+      },
       TAC_Validity: {
         value: { type: String, default: "" },
         label: { type: String, default: "TAC Validity" },
@@ -469,7 +469,7 @@ const PositionLampsSchema = mongoose.Schema({
     properties: {
       // Parking_Lamp_led_Rear: {
       //   value: { type: String, default: "" },
-      //   label: { type: String, default: "Parking Lamp LED – Rear" },
+      //   label: { type: String, default: "Parking Lamp LED  Rear" },
       //   display: { type: Boolean, default: false },
       // },
       Make_of_Parking_lamp_led_rear: {
